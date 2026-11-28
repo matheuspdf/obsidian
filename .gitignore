@@ -4,3 +4,9 @@
 .obsidian/workspace.json
 .obsidian/plugins/obsidian-git/data.json
 conflict-files-obsidian-git.md
+
+# Resíduos do Syncthing (não versionar)
+.stfolder/
+.stfolder.removed-*/
+.stversions/
+*.sync-conflict-*
