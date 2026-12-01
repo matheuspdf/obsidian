@@ -20,7 +20,16 @@ fonte: https://learn.microsoft.com/training/modules/introduction-to-ad-ds/
 > - Comparar as opções de implantação (on-premises, Azure IaaS, Entra Domain Services)
 
 > [!pencil] Minhas anotações
-> *(escreva aqui durante a aula, sem formatar. Eu organizo depois.)*
+> O AD DS é um serviço de diretório feito para centralizar todas as identidades na estrutura de redes, seja senhas, usuários, computadores etc.
+> Ele é composto por componentes físicos e lógicos. Entre os componentes lógicos estão as partições, Schemas, domínios, árvores de domínio, florestas, sites, OUs e Containers.
+> Dentro dos componentes físicos estão os Domain controllers, Data stores, Global catalog servers e o RODCs. (Ready only domain controller)
+> A floresta é a estrutura máxima do AD. Dentro desta floresta, eu posso criar os meus domínios. Caso eu abra uma filial em outro país, por exemplo, posso criar um novo domínio dentro da mesma floresta. Fazendo isso criarei uma árvore de domínio. Entre domínios da mesma árvore, geralmente existe uma relação de confiança. Caso eu compre uma segunda empresa que já possua uma floresta, é possível criar uma relação de confiança entre florestas de modo que as duas se enxerguem, também conhecido como TRUST entre florestas.
+> Dentro de um domínio (AD), eu posso ter N unidades organizacionais (OU), e cada uma delas segue um nível hierarquico. Essa OU é uma pequena porção administrativa do meu AD. 
+
+
+
+
+
 
 ---
 
