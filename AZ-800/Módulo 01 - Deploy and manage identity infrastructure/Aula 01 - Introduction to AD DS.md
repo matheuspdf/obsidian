@@ -5,7 +5,7 @@ modulo: 01
 aula: 01
 status: estudando
 tags:
-  - az802
+  - az800
   - dominio/ad-ds
   - tipo/aula
 fonte: https://learn.microsoft.com/training/modules/introduction-to-ad-ds/
@@ -48,7 +48,7 @@ Três palavras que a prova usa e você precisa dominar:
 | **Domain Services** | a versão "com domínio" (existe também o AD LDS, sem domínio) |
 
 > [!warning] Pegadinha de prova
-> **AD DS ≠ Entra ID.** AD DS é o serviço de diretório **local**, com Kerberos/NTLM, OUs e GPOs. Entra ID é o serviço de identidade **em nuvem**, com SAML/OAuth/OpenID Connect e **sem** OUs ou GPOs. Ver [[AD DS]] e a comparação que você já fez em AZ-104.
+> **AD DS ≠ Entra ID.** AD DS é o serviço de diretório **local**, com Kerberos/NTLM, OUs e GPOs. Entra ID é o serviço de identidade **em nuvem**, com SAML/OAuth/OpenID Connect e **sem** OUs ou GPOs. Ver AD DS e a comparação que você já fez em AZ-104.
 
 ## 3. Estrutura lógica (o que você desenha no papel)
 
@@ -105,7 +105,7 @@ Forest (floresta)                       ← limite de SEGURANÇA
 | **Configuration partition** | guarda a topologia: sites, site links, serviços. Replica para toda a floresta |
 | **Domain partition** | guarda os objetos do domínio (usuários, grupos, computadores). Replica só dentro do domínio |
 | **Global catalog** | índice parcial de toda a floresta, usado em logon (UPN), grupos universais e buscas amplas |
-| **FSMO roles** | 5 funções de "dono único" para operações que não podem ser simultâneas. Ver [[FSMO]] |
+| **FSMO roles** | 5 funções de "dono único" para operações que não podem ser simultâneas. Ver FSMO |
 | **LDAP** | protocolo de consulta ao diretório (porta 389 / 636 LDAPS) |
 | **Kerberos** | protocolo de autenticação padrão do domínio (porta 88). NTLM é o legado |
 
@@ -155,10 +155,10 @@ Forest (floresta)                       ← limite de SEGURANÇA
 
 ## Próximo passo
 
-- [ ] Ler [[AD DS]], [[Floresta e domínio]], [[Unidade Organizacional (OU)]], [[Controlador de domínio]]
-- [ ] Responder [[01 - AD DS - Perguntas]] de cabeça
+- [ ] Ler AD DS, Floresta e domínio, Unidade Organizacional (OU), Controlador de domínio
+- [ ] Responder 01 - AD DS - Perguntas de cabeça
 - [ ] Lab: instalar a role e promover o primeiro DC de uma floresta nova
 - [ ] Depois: `Aula 02 - Manage AD DS domain controllers and FSMO roles`
 
 ---
-Domínio: [[01 - AD DS - MOC]] · Índice: [[00 - AZ-802 - MOC]]
+Domínio: 01 - AD DS - MOC · Índice: 00 - AZ-800 - MOC
